@@ -12,3 +12,7 @@ For Testnet, we use simple, non-optimize transaction format.
 * **LOG** - just write a body (after base64 decoding) to a stdout
 * **CET** - Cryptocurrenct Exchange Trades - source trades from crypto exchanges
 * **FET** - Finance Exchange Trades - reserves for tradition finance data
+* **RAS** - Register Assets Symbol, used for a register new assets at a network (e.g. new futures, indices or other)
+* **DST** - Data Source Task - new data source list to provide data at next interval
+* **REF** - New Reference Rate
+* **IDX** - New Index value
